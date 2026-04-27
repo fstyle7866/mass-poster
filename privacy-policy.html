@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - FB Turbo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #00f2ff;
+            --primary-glow: rgba(0, 242, 255, 0.15);
+            --bg-dark: #0a0b10;
+            --bg-card: #14161f;
+            --text-main: #e2e8f0;
+            --text-dim: #94a3b8;
+            --border: rgba(255, 255, 255, 0.08);
+            --radius: 16px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .background-glow {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 50% -20%, var(--primary-glow) 0%, transparent 70%);
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 80px auto;
+            padding: 0 24px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .logo {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--primary);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #000;
+            font-weight: 800;
+            font-size: 20px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #fff 0%, #94a3b8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .last-updated {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+        }
+
+        .policy-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 50px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        h2::before {
+            content: '';
+            display: block;
+            width: 4px;
+            height: 24px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: var(--text-dim);
+        }
+
+        ul {
+            margin-bottom: 15px;
+            padding-left: 20px;
+            color: var(--text-dim);
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .contact-box {
+            margin-top: 50px;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+            border: 1px dashed var(--border);
+            text-align: center;
+        }
+
+        .contact-email {
+            color: var(--primary);
+            font-weight: 600;
+            text-decoration: none;
+            font-size: 1.1rem;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-bottom: 40px;
+            color: var(--text-dim);
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            .policy-card { padding: 30px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="background-glow"></div>
+
+    <div class="container">
+        <header>
+            <div class="logo">
+                <div class="logo-icon">T</div>
+                <span style="font-size: 24px; font-weight: 800; letter-spacing: 1px;">FB <span style="color: var(--primary);">TURBO</span></span>
+            </div>
+            <h1>Privacy Policy</h1>
+            <p class="last-updated">Last Updated: April 27, 2026</p>
+        </header>
+
+        <main class="policy-card">
+            <section>
+                <h2>1. Introduction</h2>
+                <p>Welcome to <strong>FB Turbo</strong> ("we," "our," or "us"). We are committed to protecting your privacy. This Privacy Policy explains how our application handles information when you use our services to manage your Facebook assets and campaigns.</p>
+            </section>
+
+            <section>
+                <h2>2. Data Collection</h2>
+                <p><strong>FB Turbo</strong> is a local-first industrial application. We do not store your Facebook data, access tokens, or personal information on our own servers. All data, including:</p>
+                <ul>
+                    <li>Facebook Access Tokens</li>
+                    <li>Account Profiles and Page Information</li>
+                    <li>Campaign Content and Media</li>
+                    <li>Scheduling Data</li>
+                </ul>
+                <p>is stored strictly on your local machine within a secured local database.</p>
+            </section>
+
+            <section>
+                <h2>3. How We Use Information</h2>
+                <p>Information processed by the application is used solely for the following purposes:</p>
+                <ul>
+                    <li>Facilitating automated posting and scheduling via the Facebook Graph API.</li>
+                    <li>Managing and monitoring your Facebook pages and profiles locally.</li>
+                    <li>Providing real-time activity logs and campaign performance metrics.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>4. Third-Party Services (Facebook API)</h2>
+                <p>Our application interacts directly with Facebook via the official Graph API. By using FB Turbo, you are also bound by Facebook's Privacy Policy and Terms of Service. We only access the permissions you explicitly grant via your Access Token.</p>
+            </section>
+
+            <section>
+                <h2>5. Data Security</h2>
+                <p>Since your data stays on your local device, the security of your information depends on the security of your personal computer. We recommend using industry-standard security practices to protect your local environment.</p>
+            </section>
+
+            <section>
+                <h2>6. Your Rights</h2>
+                <p>You have full control over your data. You can delete your access tokens, campaign history, and local database at any time through the application interface or by clearing the local application data folder.</p>
+            </section>
+
+            <section>
+                <h2>7. Contact Us</h2>
+                <p>If you have any questions about this Privacy Policy or how your data is handled, please contact us at:</p>
+                <div class="contact-box">
+                    <a href="mailto:shairykhanyou+90@yandex.ru" class="contact-email">shairykhanyou+90@yandex.ru</a>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            &copy; 2026 FB Turbo Enterprise Elite. All rights reserved.
+        </footer>
+    </div>
+</body>
+</html>
